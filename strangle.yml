@@ -1,0 +1,7 @@
+playbooks:
+  - name: mediacenter
+    playbook: site.yml
+    inventory: inventory/hosts.yml
+    options:
+      user: kakwa
+      become: true
